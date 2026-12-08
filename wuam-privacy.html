@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy policy for the wuam Android app by Wolfgang Reisinger.">
+  <title>wuam · Privacy policy</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font: 100%/1.65 system-ui, sans-serif;
+      color: #263d35;
+      background: #f5f1e8;
+    }
+    body { margin: 0; }
+    main { max-width: 46rem; margin: auto; padding: 2.5rem 1.25rem 3.5rem; }
+    header { border-bottom: 1px solid #c9c4b8; padding-bottom: 1rem; }
+    h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .45rem; }
+    h2 { font-size: 1.2rem; line-height: 1.35; margin: 1.7rem 0 .5rem; }
+    p { margin: 0 0 .75rem; }
+    li { margin-bottom: .65rem; }
+    .date { color: #4e5e56; font-size: .9rem; }
+    .summary { border-left: 3px solid #87472e; background: #fae7d8; padding: .8rem 1rem; margin: 1.5rem 0; }
+    .summary p { margin: 0; }
+    a { color: #294d3f; text-underline-offset: .15em; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 2px solid #87472e; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>wuam Privacy Policy</h1>
+    <p class="date">Last updated <time datetime="2026-12-08">8 December 2026</time></p>
+  </header>
+
+  <div class="summary">
+    <p>wuam is a virtual worm for Android. It processes information on your device to show the worm and let it react to your phone. The app has no user accounts, ads, analytics or developer-operated server. The developer does not receive your location, device activity or other app data.</p>
+  </div>
+
+  <h2>Appearance and usage access</h2>
+  <p>The permission to display over other apps lets wuam show the worm while you use your phone. With optional Android usage access, wuam checks recent activity events to tell whether the home screen is active, so it can show the wormhole there. wuam does not retain a list of apps you use. Its overlay does not read other apps’ screens, typed text or browsing history.</p>
+
+  <h2>Location and your saved home</h2>
+  <p>If you grant location permission and choose to save your current location as home, wuam stores one home location on your device, including its coordinates and estimated accuracy. With location reactions enabled, wuam uses recent location fixes that Android already has to estimate how far you are from home and whether you have returned. It may do this while wuam runs over another app, when the screen is active. wuam does not start its own GPS measurements or keep a route history. Android manages location fixes according to your device settings.</p>
+
+  <h2>Calendar, alarms and device reactions</h2>
+  <ul>
+    <li><strong>Calendar and alarms.</strong> With optional calendar permission and calendar reactions enabled, wuam reads the start times of visible, non-all-day calendar events to show a general reminder. It does not read titles, descriptions or attendees. Alarm reactions use the next alarm time Android reports.</li>
+    <li><strong>Screen and connection.</strong> wuam uses screen-on and screen-off events to estimate screen time and breaks. It uses Android’s network status to tell how long the device has been online and when it reconnects. It does not inspect network traffic or measure time spent on individual websites.</li>
+    <li><strong>Sensors.</strong> If enabled and supported by your phone, wuam uses motion, orientation, light, proximity and air-pressure readings to react to movement and surroundings. Optional physical activity permission lets it use the phone’s step counter. Step counting may continue with the screen off so wuam can comment when you wake the screen.</li>
+  </ul>
+
+  <h2>Local storage and deletion</h2>
+  <p>wuam keeps your settings in private app storage, including the names you enter, the date the worm moved in, appearance and sound preferences, the wormhole position and any saved home location. It also keeps a short description of the most recent phone event, which may include a duration, distance or step count, and the most recent dates or times used to avoid repeat greetings and reminders. Raw sensor readings, temporary counters and recent distance comparisons are held in memory as needed.</p>
+  <p>You can turn features off in wuam or revoke permissions in Android settings. Saved settings and the saved home remain until replaced or deleted. To remove all local wuam data, clear the app’s storage in Android settings or uninstall wuam. wuam excludes its preferences from Android cloud backup and device transfer. The developer has no copy of your app data to restore.</p>
+
+  <h2>Optional Google Play purchase</h2>
+  <p>Google Play processes the optional one-time purchase and handles your payment details under <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>. wuam checks the purchase status through Google Play and remembers the unlock on your device. Google Play can restore it when you reinstall using the same Google Play account. The developer can access order information through Google Play to manage purchase support and any applicable accounting obligations. The app does not receive your payment card details.</p>
+
+  <h2>Privacy contact</h2>
+  <p>wuam is developed by Wolfgang Reisinger. For privacy questions or requests, email <a href="mailto:pixelbuch2016@gmail.com">pixelbuch2016@gmail.com</a>. If you email the developer, your email address and message are used to handle your enquiry and kept only as long as needed for that purpose or to meet legal obligations. The mailbox is hosted by Gmail. See <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</p>
+  <p>Where applicable, you may request access, correction, erasure, restriction or portability, object to processing, or complain to a supervisory authority such as the <a href="https://dsb.gv.at/">Austrian Data Protection Authority</a>.</p>
+
+  <h2>This policy page</h2>
+  <p>This page contains no tracking scripts, cookies, ads or external fonts. If you view it on GitHub Pages, GitHub may process your IP address and technical information to serve the page. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.</p>
+</main>
+</body>
+</html>
